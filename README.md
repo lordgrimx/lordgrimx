@@ -1,39 +1,96 @@
-# Merhaba, ben Sabri Alperen Kaya 👋
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+    <img width="100%" alt="Sabri Alperen Kaya" src="assets/header-light.svg">
+  </picture>
+</p>
 
-Manisa Celal Bayar Üniversitesi Bilgisayar Mühendisliği mezunu bir Full-Stack Geliştiriciyim. Web geliştirme alanına büyük bir özveriyle odaklanmış durumdayım.
+<p align="center">
+  <a href="https://sabrialperenkaya.com.tr"><b>Portfolio</b></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/sabri-alperen-kaya-22b14b265"><b>LinkedIn</b></a> &nbsp;·&nbsp;
+  <a href="https://leetcode.com/u/lordgrimx/"><b>LeetCode</b></a> &nbsp;·&nbsp;
+  <a href="mailto:sabri.alperen.kaya@gmail.com"><b>E-mail</b></a>
+</p>
 
----
+<details open>
+<summary><b>🇬🇧 English</b></summary>
+<br>
 
-### 🌱 Hakkımda
+I'm a frontend developer and UI/UX designer from Aydın, Türkiye. I design interfaces in Figma, build them in React and Next.js, and take them through to deployment.
 
-Hedefim, tam donanımlı (full-stack) bir geliştirici olmak ve bu unvanı sürekli öğrenme ve pratikle hak ederek kazanmaktır. Azim ve kararlılık en güçlü yönlerimdendir; karşılaştığım sorunları çözene veya görevleri tamamlayana kadar disiplinli bir şekilde çalışırım. Yeni şeyler öğrenmeyi seviyor ve kendimi geliştirmeyi temel bir ilke olarak benimsiyorum.
+- **At work:** I build ERP and CRM interfaces at İzelmak Makina. I also built an internal request and IT inventory system there on my own, from the FastAPI backend to deployment.
+- **On my own:** I make independent software and SaaS products under the name [SAK Yazılım](https://sakyazilim.com).
+- **Background:** Computer Engineering, Manisa Celal Bayar University.
 
----
+#### Selected work
 
-### 💻 Teknoloji Yetkinliklerim
+| Project | What it is | Built with |
+|:--|:--|:--|
+| **[PilatesFlow](https://pilatesflow.sakyazilim.com)** | Studio management for Pilates studios: classes, members and payments, on web and mobile. [Case study](https://sabrialperenkaya.com.tr/work/pilates-flow-studyo-ve-ogrenci-takip-platformu) | Next.js, TypeScript, Figma |
+| **[ai-context](https://github.com/lordgrimx/ai-context)** | A command-line tool that sets up skills and project context for AI coding tools from a single source | `npx @sabrialperenkaya/ai-context` |
+| **[QR Virtual Card](https://github.com/lordgrimx/QrVirtualCardGenerator)** | Digital membership cards verified by QR code | Next.js, FastAPI, PostgreSQL |
+| **[GEC with T5-small](https://github.com/lordgrimx/GECModel_With_T5small)** | A model trained to correct English grammar, designed to fit in 6 GB of VRAM | Python, T5 |
 
-CV'mde belirttiğim ve projelerimde aktif olarak kullandığım teknolojiler:
+I write down what I learn about JavaScript, React and web security in **[Today I Learned](https://github.com/lordgrimx/TIL-Today-I-Learned)** (in Turkish).
 
-* **Frontend:** Next.js / Vite / React.js, HTML/CSS / Bootstrap / TailwindCSS / Javascript / Typescript
-* **Backend:** Node.js, C#/.NET 8 and Entity Framework, Python/Django, Flask
-* **Veritabanı:** MsSQL / MongoDB / Postgre SQL
-* **Diğer Araçlar:** Selenium, SwaggerUI, TensorFlow, Hugging Face
-* **Profesyonel Beceriler:** Ekip çalışması, iyi iletişim, problem çözme kabiliyeti
+</details>
 
----
+<details>
+<summary><b>🇹🇷 Türkçe</b></summary>
+<br>
 
-### 📫 Bana Ulaşın
+Aydın'da yaşayan bir frontend geliştirici ve UI/UX tasarımcıyım. Arayüzleri Figma'da tasarlıyor, React ve Next.js ile geliştiriyor, yayına alana kadar takip ediyorum.
 
-* **LinkedIn:** [https://www.linkedin.com/in/sabri-alperen-kaya-22b14b265](https://www.linkedin.com/in/sabri-alperen-kaya-22b14b265)
-* **LeetCode:** [https://leetcode.com/u/lordgrimx/](https://leetcode.com/u/lordgrimx/)
-* **Kişisel Web Sitesi:** [https://www.sabrialperenkaya.com.tr](https://www.sabrialperenkaya.com.tr)
-* **E-posta:** [mailto:sabri.alperen.kaya@gmail.com](mailto:sabri.alperen.kaya@gmail.com)
+- **İşte:** İzelmak Makina'da ERP ve CRM arayüzleri geliştiriyorum. Şirket içi talep yönetimi ve BT envanter sistemini de FastAPI backend'inden yayına almaya kadar tek başıma yaptım.
+- **Kendi projelerim:** [SAK Yazılım](https://sakyazilim.com) adıyla bağımsız yazılım ve SaaS ürünleri geliştiriyorum.
+- **Eğitim:** Manisa Celal Bayar Üniversitesi, Bilgisayar Mühendisliği.
 
----
+#### Seçtiğim projeler
 
-### 📊 GitHub İstatistiklerim
+| Proje | Ne yapıyor? | Teknolojiler |
+|:--|:--|:--|
+| **[PilatesFlow](https://pilatesflow.sakyazilim.com)** | Pilates stüdyoları için web ve mobilde ders, üye ve ödeme yönetimi. [Proje detayı](https://sabrialperenkaya.com.tr/work/pilates-flow-studyo-ve-ogrenci-takip-platformu) | Next.js, TypeScript, Figma |
+| **[ai-context](https://github.com/lordgrimx/ai-context)** | Yapay zekâ kodlama araçlarının skill'lerini ve proje bağlamını tek kaynaktan kuran komut satırı aracı | `npx @sabrialperenkaya/ai-context` |
+| **[QR Virtual Card](https://github.com/lordgrimx/QrVirtualCardGenerator)** | QR kodla doğrulanan dijital üyelik kartı | Next.js, FastAPI, PostgreSQL |
+| **[T5-small ile GEC](https://github.com/lordgrimx/GECModel_With_T5small)** | İngilizce dil bilgisi hatalarını düzelten, 6 GB VRAM'e sığacak şekilde tasarlanmış model | Python, T5 |
 
-<p align="left">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=lordgrimx&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lordgrimx&layout=compact&langs_count=8&theme=dracula"/>
+JavaScript, React ve web güvenliğinde öğrendiklerimi **[Today I Learned](https://github.com/lordgrimx/TIL-Today-I-Learned)** reposunda not alıyorum.
+
+</details>
+
+### Stack
+
+<p>
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-21262d?style=flat-square&logo=typescript&logoColor=white">
+  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-21262d?style=flat-square&logo=javascript&logoColor=white">
+  <img alt="React" src="https://img.shields.io/badge/React-21262d?style=flat-square&logo=react&logoColor=white">
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-21262d?style=flat-square&logo=nextdotjs&logoColor=white">
+  <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind%20CSS-21262d?style=flat-square&logo=tailwindcss&logoColor=white">
+  <img alt="Three.js" src="https://img.shields.io/badge/Three.js-21262d?style=flat-square&logo=threedotjs&logoColor=white">
+  <img alt="Electron" src="https://img.shields.io/badge/Electron-21262d?style=flat-square&logo=electron&logoColor=white">
+<br>
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-21262d?style=flat-square&logo=nodedotjs&logoColor=white">
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-21262d?style=flat-square&logo=fastapi&logoColor=white">
+  <img alt="Django" src="https://img.shields.io/badge/Django-21262d?style=flat-square&logo=django&logoColor=white">
+  <img alt="Flask" src="https://img.shields.io/badge/Flask-21262d?style=flat-square&logo=flask&logoColor=white">
+  <img alt=".NET" src="https://img.shields.io/badge/.NET-21262d?style=flat-square&logo=dotnet&logoColor=white">
+<br>
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-21262d?style=flat-square&logo=postgresql&logoColor=white">
+  <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-21262d?style=flat-square&logo=mongodb&logoColor=white">
+  <img alt="SQL Server" src="https://img.shields.io/badge/SQL%20Server-21262d?style=flat-square">
+  <img alt="Figma" src="https://img.shields.io/badge/Figma-21262d?style=flat-square&logo=figma&logoColor=white">
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-21262d?style=flat-square&logo=linux&logoColor=white">
+</p>
+
+### GitHub
+
+<p>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lordgrimx&theme=github_dark">
+    <img width="49%" alt="GitHub stats" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=lordgrimx&theme=github">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lordgrimx&theme=github_dark">
+    <img width="49%" alt="Repositories per language" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=lordgrimx&theme=github">
+  </picture>
 </p>
